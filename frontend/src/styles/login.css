@@ -1,0 +1,107 @@
+.login-container {
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(to bottom right, #e6edff, #f4f8ff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-card {
+  background: white;
+  width: 420px;
+  padding: 40px;
+  border-radius: 22px;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.1);
+}
+
+.login-icon {
+  width: 60px;
+  height: 60px;
+  background: #4F46E5;
+  color: white;
+  border-radius: 50%;
+  margin: 0 auto;
+  display: flex;
+  font-size: 30px;
+  align-items: center;
+  justify-content: center;
+}
+
+h2 {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.subtext {
+  text-align: center;
+  margin-bottom: 20px;
+  color: gray;
+}
+
+label {
+  font-weight: 500;
+  margin-top: 10px;
+  display: block;
+}
+
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #d3d3d3;
+  font-size: 15px;
+  box-sizing: border-box;
+}
+
+.roles {
+  display: flex;
+  gap: 20px;
+  margin: 10px 0 20px 0;
+}
+
+.btn-primary {
+  width: 100%;
+  background: #4F46E5;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background: #4338CA;
+}
+
+.forgot {
+  text-align: center;
+  margin-top: 20px;
+  color: #4F46E5;
+  cursor: pointer;
+}
+
+.forgot:hover {
+  text-decoration: underline;
+}
+
+.register-text {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.register-text a {
+  color: #4F46E5;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.register-text a:hover {
+  text-decoration: underline;
+}

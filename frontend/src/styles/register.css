@@ -1,0 +1,102 @@
+/* Background */
+.register-container {
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(to bottom right, #e6edff, #f4f8ff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Card */
+.register-card {
+  background: white;
+  width: 420px;
+  padding: 40px;
+  border-radius: 22px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+}
+
+/* Icon Circle */
+.register-icon {
+  width: 60px;
+  height: 60px;
+  background: #4f46e5;
+  color: white;
+  border-radius: 50%;
+  margin: 0 auto;
+  display: flex;
+  font-size: 30px;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Title */
+h2 {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* Subtitle */
+.subtext {
+  text-align: center;
+  margin-bottom: 20px;
+  color: gray;
+}
+
+/* Labels */
+label {
+  font-weight: 500;
+  margin-top: 10px;
+  display: block;
+}
+
+/* Inputs */
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #d3d3d3;
+  font-size: 15px;
+  box-sizing: border-box;
+}
+
+/* Primary Button */
+.btn-primary {
+  width: 100%;
+  background: #4f46e5;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  font-size: 17px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.btn-primary:hover {
+  background: #4338ca;
+}
+
+/* Switch text */
+.login-text {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 15px;
+}
+
+.login-text a {
+  color: #4f46e5;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.login-text a:hover {
+  text-decoration: underline;
+}

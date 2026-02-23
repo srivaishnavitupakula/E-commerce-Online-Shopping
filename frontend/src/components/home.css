@@ -1,0 +1,153 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 60px;
+  background: #fff;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  font-size: 22px;
+  color: #5b5bf7;
+}
+
+.nav-center a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.nav-right {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.logout {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+/* CART STYLE */
+.cart-link {
+  position: relative;
+  padding-right: 10px;
+}
+
+.cart-badge {
+  position: absolute;
+  top: -6px;
+  right: -10px;
+  background: #5a4df5;
+  color: white;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 50%;
+}
+
+/* Hero */
+.hero {
+  height: 80vh;
+  background: #f5f5f5;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding-right: 80px;
+}
+
+.hero-card {
+  background: #fff3e3;
+  padding: 40px;
+  width: 400px;
+}
+
+.hero-card .new {
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.hero-card h1 {
+  font-size: 32px;
+  margin: 15px 0;
+  color: #b88e2f;
+}
+
+.hero-card .desc {
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.hero-card button {
+  padding: 12px 25px;
+  border: none;
+  background: #b88e2f;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* CATEGORY SECTION */
+.category-section {
+  padding: 50px 60px;
+}
+
+.category-title {
+  font-size: 20px;
+  margin-bottom: 30px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.category-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 40px 20px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+}
+
+.category-icon {
+  width: 70px;
+  height: 70px;
+  background: #eef0ff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  margin: 0 auto 15px;
+}
+
+.category-card p {
+  font-size: 16px;
+  font-weight: 500;
+}
